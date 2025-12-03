@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model files
+models/
+.使用的模型的仓库代码/
+
+# IDE files
+.idea/
+.vscode/
